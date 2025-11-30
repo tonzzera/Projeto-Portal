@@ -1,4 +1,6 @@
 #featured {
+    grid-area: featured;
+
     img {
         height: 100%;
         object-fit: cover;
@@ -20,19 +22,115 @@
         background: linear-gradient(180deg,
                 transparent 0%,
                 #020617 100%);
-}
-        figcaption {
-            position: absolute;
-            bottom: 0;
-            padding: 24px;
+    }
 
-            h2 {
-                margin-top: 8px;
-            }
+    figcaption {
+        position: absolute;
+        bottom: 0;
+        padding: 24px;
 
-            &:has(.text-lg) {
-                padding: 12px;
-            }
+        h2 {
+            margin-top: 8px;
         }
+
+        &:has(.text-lg) {
+            padding: 12px;
+        }
+    }
+
+}
+
+section header {
+    margin-block: 12px 24px;
+    border-top: 1px solid var(--stroke-color);
+    font: var(---text-span);
+
+    a {
+        justify-self: end;
+        align-items: center;
+        gap: 8px;
+
+        span {
+            background-image: url(/assets/icons/ArrowRight.svg);
+            width: 16px;
+            height: 16px;
+
+            &:hover {
+                background-image: url(/assets/icons/ArrowRight-hover.svg);
+                width: 16px;
+                height: 16px;
+            }
+
+        }
+
+
+    }
+
+
+
+}
+
+
+#weekly {
+
+    grid-area: weekly;
+
+    header img {
+        height: 160px;
+        border-radius: 4px;
+
+    }
+
+    figure {
+        position: relative;
+
+        .content-tag {
+            position: absolute;
+            top: 8px;
+            left: 8px;
+        }
+    }
+}
+
+#weekly div {
+    grid-template-columns: repeat(4, 292px);
+}
+
+
+#ia {
+    grid-area: ia;
+
+    img {
+        width: 176px;
+        aspect-ratio: 1/1;
+        object-fit: cover;
+    }
+
+    h3 {
+        margin-block: 8px 4px;
+    }
+}
+
+#ads img {
+    margin-top: 10px;
+    width: 488px;
+    height: 280px;
+    border-radius: 4px;
     
+}
+
+#more{
+    
+    margin-top: 28px;
+    h3{
+        margin-top: 8px;
+    }
+}
+
+
+#more img {
+    width: 72px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+
 }
