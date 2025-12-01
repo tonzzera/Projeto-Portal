@@ -51,12 +51,12 @@ section header {
         gap: 8px;
 
         span {
-            background-image: url('../../assets/icons/ArrowRight.svg');
+            background-image: url(https://tonzzera.github.io/Projeto-Portal/assets/icons/ArrowRight.svg);
             width: 16px;
             height: 16px;
 
             &:hover {
-                background-image: url(/assets/icons/ArrowRight-hover.svg);
+                background-image: url(https://tonzzera.github.io/Projeto-Portal/assets/icons/ArrowRight-hover.svg);
                 width: 16px;
                 height: 16px;
             }
