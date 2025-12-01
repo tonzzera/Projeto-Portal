@@ -1,3 +1,9 @@
+
+
+/*Este arquivo centraliza todas as classes e estilizações voltadas exclusivamente para o cabeçalho principal (<header>) do projeto.
+É importante salientar que ele se refere apenas ao header global e não aos elementos de cabeçalho (<h1> a <h3>) ou títulos contidos em outras seções (<section>).
+A estilização dos elementos de cabeçalho internos às seções está centralizada em um arquivo separado.*/
+
 header{
     padding-block: 20px;
 }

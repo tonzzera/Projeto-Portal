@@ -1,3 +1,5 @@
+/* Neste arquivo, agrupei todas as classes utilitárias de uma forma que o entendimento das mesmas e suas funções dentro do código ficasse claro.
+Todas estão concentradas neste arquivo único, o que otimizará meu tempo e facilitará a estilização do projeto.*/
 
 .grid{
     display: grid;
@@ -29,6 +31,8 @@
 .text-sm{
     font: var(--text-sm);
 }
+
+/*Dou destaque a esta classe: ela é focada em estilizar o <span> de cada card de uma forma que facilita e destaca para o usuário qual é o tema do conteúdo.*/
 
 .content-tag{
     display: inline-block;

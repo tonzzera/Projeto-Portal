@@ -1,3 +1,9 @@
+/*Este arquivo é dedicado às seções (<section>) que compõem o elemento principal (<main>) do projeto. Utilizamos o seletor ID para estilizar e identificar cada uma dessas seções.
+É crucial destacar a declaração da classe .card, que é responsável pela estilização de todos os cards do projeto. Para adicionar elementos decorativos ou de destaque, a classe utiliza o pseudoelemento ::before.
+Por fim, este arquivo inclui a estilização do seletor de elemento section header (o header de cada seção), dando continuidade à abordagem de separação mencionada em outros arquivos do projeto.*/
+
+
+
 #featured {
     grid-area: featured;
 
@@ -51,12 +57,12 @@ section header {
         gap: 8px;
 
         span {
-            background-image: url(/assets/icons/ArrowRight.svg);
+            background-image: url(https://tonzzera.github.io/Projeto-Portal/assets/icons/ArrowRight.svg);
             width: 16px;
             height: 16px;
 
             &:hover {
-                background-image: url(/assets/icons/ArrowRight-hover.svg);
+                background-image: url(https://tonzzera.github.io/Projeto-Portal/assets/icons/ArrowRight-hover.svg);
                 width: 16px;
                 height: 16px;
             }

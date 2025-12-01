@@ -1,3 +1,10 @@
+/*Este arquivo é dedicado ao reset de estilos (como margin e padding) e à declaração das variáveis (tokens de design) que serão utilizadas em todo o projeto.
+É importante ressaltar que a criação de classes utilitárias não está presente aqui, apenas a definição das variáveis que serão usadas para construir essas classes em outro arquivo.
+Declaro aqui também a classe container, que tem como objetivo centralizar o conteúdo do projeto. Esta classe é aplicada tanto no cabeçalho (<header>) quanto no conteúdo principal (<main>).
+Por fim, defino outras classes voltadas para os elementos de cabeçalho (h1, h2, etc.) a fim de que eles herdem a estilização básica e tipográfica do elemento pai <body>.*/
+
+
+
 * {
     margin: 0;
     padding: 0;
